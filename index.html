@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karthikeyan Ganesan – IT Service Delivery Manager</title>
+<meta name="description" content="Portfolio of Karthikeyan Ganesan, IT Service Delivery Manager with 25+ years in IT, leading global enterprise delivery.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EEF2F4; --surface:#FFFFFF; --ink:#12263A; --muted:#51647A; --line:#D3DCE3;
+  --accent:#0E7C86; --accent-ink:#FFFFFF; --warn:#C77A0A; --soft:#E1ECEF;
+  --head:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;
+  --body:"IBM Plex Sans","Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1A26; --surface:#15283A; --ink:#E8EFF5; --muted:#9FB2C4; --line:#27415A;
+    --accent:#4FC3CE; --accent-ink:#0E1A26; --warn:#F0B050; --soft:#1B3347;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1A26; --surface:#15283A; --ink:#E8EFF5; --muted:#9FB2C4; --line:#27415A;
+  --accent:#4FC3CE; --accent-ink:#0E1A26; --warn:#F0B050; --soft:#1B3347;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{font:700 18px var(--head);text-decoration:none;margin-right:auto}
+.nav a.l{font-size:15px;color:var(--muted);text-decoration:none}
+.nav a.l:hover{color:var(--ink)}
+.theme{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 14px;font:500 14px var(--body);cursor:pointer}
+@media(max-width:720px){.nav a.l{display:none}}
+
+/* hero */
+.hero{padding:72px 0 56px}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+h1{font:800 clamp(44px,7vw,84px)/.98 var(--head);letter-spacing:-.03em;margin:0 0 20px}
+.role{font:600 clamp(19px,2.4vw,24px)/1.35 var(--head);color:var(--accent);margin:0 0 20px}
+.lede{color:var(--muted);max-width:56ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-1px)}
+
+/* dashboard (the one memorable thing) */
+.board{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 18px 40px -24px rgba(18,38,58,.35)}
+.board h2{font:700 15px var(--head);margin:0 0 4px;color:var(--muted)}
+.board .sub{font-size:14px;color:var(--muted);margin:0 0 20px}
+.meter{margin:0 0 22px}
+.meter .row{display:flex;justify-content:space-between;align-items:baseline;font-weight:600}
+.meter .val{font:800 30px var(--head);letter-spacing:-.02em}
+.track{position:relative;height:12px;background:var(--soft);border-radius:99px;margin:8px 0 6px;overflow:hidden}
+.fill{position:absolute;inset:0 auto 0 0;width:0;background:var(--accent);border-radius:99px;transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.fill.warn{background:var(--warn)}
+.mark{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);opacity:.6}
+.cap{font-size:13.5px;color:var(--muted);display:flex;justify-content:space-between}
+.replay{margin-top:4px;background:none;border:none;color:var(--accent);font:600 14px var(--body);cursor:pointer;padding:0;text-decoration:underline}
+
+/* sections */
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2.t{font:800 clamp(30px,4vw,44px)/1.05 var(--head);letter-spacing:-.025em;margin:0 0 12px}
+.intro{color:var(--muted);max-width:60ch;margin:0 0 36px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.stat{padding:26px 22px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:800 clamp(30px,4vw,44px)/1 var(--head);letter-spacing:-.03em;margin-bottom:8px}
+.stat span{color:var(--muted);font-size:15px;line-height:1.4;display:block}
+@media(max-width:820px){.hero .grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+/* impact */
+.impact{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.impact article{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px}
+.impact h3{font:700 20px/1.2 var(--head);margin:0 0 10px}
+.impact p{margin:0;color:var(--muted);font-size:16px}
+@media(max-width:820px){.impact{grid-template-columns:1fr}}
+
+/* timeline (a real sequence) */
+.tl{list-style:none;margin:0;padding:0 0 0 26px;border-left:2px solid var(--line)}
+.tl>li{position:relative;padding:0 0 38px 22px}
+.tl>li::before{content:"";position:absolute;left:-35px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl .when{font-weight:600;color:var(--accent);font-size:15px}
+.tl h3{font:700 22px/1.25 var(--head);margin:2px 0 2px}
+.tl .org{color:var(--muted);margin:0 0 12px;font-size:15.5px}
+.tl ul{margin:0;padding-left:20px}
+.tl li li{margin:0 0 7px}
+.sub-roles{margin:14px 0 0;padding:0;list-style:none;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.sub-roles li{display:flex;justify-content:space-between;gap:16px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:15.5px}
+.sub-roles li:last-child{border-bottom:0}
+.sub-roles span{color:var(--muted);white-space:nowrap;font-size:14.5px}
+.sub-roles em{font-style:normal;display:block;color:var(--muted);font-size:14px}
+@media(max-width:560px){.sub-roles li{flex-direction:column;gap:2px}}
+details.early{margin-top:6px}
+details.early summary{cursor:pointer;font-weight:600;color:var(--accent);padding:6px 0}
+details.early .tl{margin-top:22px}
+
+/* skills */
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px}
+.skill h3{font:700 19px var(--head);margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--soft);padding:5px 12px;border-radius:99px;font-size:14.5px}
+@media(max-width:720px){.skills{grid-template-columns:1fr}}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.list{margin:0;padding:0;list-style:none}
+.list li{padding:12px 0;border-bottom:1px solid var(--line)}
+.list li:last-child{border-bottom:0}
+@media(max-width:720px){.two{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--ink);color:var(--bg);border-radius:20px;padding:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.contact h2{font:800 clamp(28px,4vw,42px)/1.08 var(--head);letter-spacing:-.025em;margin:0 0 10px;color:var(--bg)}
+.contact p{margin:0;opacity:.8}
+.contact ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.contact a{display:block;padding:14px 18px;border:1.5px solid color-mix(in srgb,var(--bg) 40%,transparent);border-radius:12px;text-decoration:none;font-weight:600}
+.contact a:hover{background:var(--bg);color:var(--ink)}
+.contact small{display:block;font-weight:400;opacity:.7;font-size:13.5px}
+@media(max-width:760px){.contact{grid-template-columns:1fr;padding:30px 24px}}
+footer{padding:36px 0 56px;color:var(--muted);font-size:14.5px}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Karthikeyan Ganesan</a>
+    <a class="l" href="#impact">Impact</a>
+    <a class="l" href="#experience">Experience</a>
+    <a class="l" href="#skills">Skills</a>
+    <a class="l" href="#credentials">Credentials</a>
+    <a class="l" href="#contact">Contact</a>
+    <button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme">Theme</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap grid">
+    <div>
+      <h1>Karthikeyan Ganesan</h1>
+      <p class="role">IT Service Delivery Manager. I keep large enterprise IT running to the SLA, and keep the people running it growing.</p>
+      <p class="lede">25+ years in IT, including nearly 20 at TCS delivering for CN Rail, Shell, Ardent Mills and Kimberly-Clark, with onsite experience in the United States. Now leading End User Services, ITSM and ServiceNow operations at HCLTech.</p>
+      <div class="cta">
+        <a class="btn p" href="#contact">Get in touch</a>
+        <a class="btn" href="#experience">See my experience</a>
+      </div>
+    </div>
+
+    <aside class="board" aria-label="Results at CN Rail">
+      <h2>CN Rail account, 2021–2026</h2>
+      <p class="sub">What proactive governance changed</p>
+
+      <div class="meter">
+        <div class="row"><span>SLA compliance</span><span class="val" data-count="96" data-from="80" data-suffix="%">80%</span></div>
+        <div class="track"><div class="fill" data-w="96" data-from="80"></div><i class="mark" style="left:80%"></i></div>
+        <div class="cap"><span>Started at 80%</span><span>Reached 96%</span></div>
+      </div>
+
+      <div class="meter">
+        <div class="row"><span>Recurring incidents</span><span class="val" data-count="-90" data-from="0" data-suffix="%">0%</span></div>
+        <div class="track"><div class="fill warn" data-w="90" data-from="0"></div></div>
+        <div class="cap"><span>Through root cause analysis</span><span>90% fewer</span></div>
+      </div>
+
+      <div class="meter" style="margin-bottom:12px">
+        <div class="row"><span>Customer satisfaction</span><span class="val">98%+</span></div>
+        <div class="track"><div class="fill" data-w="98" data-from="0"></div></div>
+        <div class="cap"><span>On a $100M contract</span><span>Sustained</span></div>
+      </div>
+      <button class="replay" id="replay" type="button">Replay</button>
+    </aside>
+  </div>
+</div>
+
+<section style="padding-top:0;border-top:0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>25+</b><span>years in IT operations and service delivery</span></div>
+      <div class="stat"><b>200+</b><span>people led across 10 service towers</span></div>
+      <div class="stat"><b>$100M</b><span>contract owned end to end</span></div>
+      <div class="stat"><b>98%+</b><span>customer satisfaction, sustained</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="impact">
+  <div class="wrap">
+    <h2 class="t">Where I add value</h2>
+    <p class="intro">Three things clients and leadership have come to rely on me for.</p>
+    <div class="impact">
+      <article>
+        <h3>Budget and margin control</h3>
+        <p>Led enterprise-wide automation across the project portfolio. Removing manual touchpoints and reducing dependence on individuals improved margins and cut cost, while standard processes lifted productivity and quality.</p>
+      </article>
+      <article>
+        <h3>Executive stakeholder trust</h3>
+        <p>Single point of contact for service performance, governance and escalations. Resolved critical customer escalations with no SLA breach and kept stakeholders informed through every major incident.</p>
+      </article>
+      <article>
+        <h3>Leaders who grow</h3>
+        <p>Run a 200+ member team through mentoring, cross-skilling, succession planning and retention, building the next layer of delivery leaders.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2 class="t">Experience</h2>
+    <p class="intro">From desktop support in Madurai to leading global delivery for enterprise clients.</p>
+
+    <ol class="tl">
+      <li>
+        <div class="when">Nov 2026 – Present</div>
+        <h3>Service Delivery Manager</h3>
+        <p class="org">HCLTech Ltd. · Chennai, India</p>
+        <ul>
+          <li>Lead End User Services, ITSM and ServiceNow operations, owning contractual SLAs, KPIs and customer satisfaction.</li>
+          <li>Lead teams across Incident, Problem, Change, Request, Asset and Major Incident Management.</li>
+          <li>Drive ServiceNow governance, workflow optimization and automation.</li>
+          <li>Run service reviews, risk management and escalations with executive stakeholders; manage vendors, budgets, forecasts and capacity plans.</li>
+        </ul>
+      </li>
+
+      <li>
+        <div class="when">Jan 2007 – Oct 2026</div>
+        <h3>Tata Consultancy Services</h3>
+        <p class="org">Chennai, India, with onsite assignments in the USA</p>
+        <ul>
+          <li><strong>Service Delivery Manager, CN Rail (Oct 2021 – Oct 2026).</strong> Led offshore delivery across 10 towers: End User Services, Infrastructure, Mainframe, Data Center Operations, Middleware and Workplace Services.</li>
+          <li>Lifted SLA compliance from 80% to 96% and cut recurring incidents by 90% through proactive governance and structured problem management.</li>
+          <li>Directed major incident management, weekly and monthly performance dashboards, audits, compliance checks and risk reviews.</li>
+          <li>Managed service desk, L2/L3 teams and external vendors. Contributed to modernization using AI, automation and data-driven service management.</li>
+        </ul>
+        <ul class="sub-roles" aria-label="Earlier TCS roles">
+          <li><div>Project Manager, Shell End User Services<em>Houston, USA (onsite)</em></div><span>2019 – 2021</span></li>
+          <li><div>Service Delivery Manager, Ardent Mills Desktop Services<em>Chennai, India (offshore)</em></div><span>2016 – 2018</span></li>
+          <li><div>Operations Lead, Kimberly-Clark Desktop Services<em>Neenah, Wisconsin, USA (onsite)</em></div><span>2011 – 2016</span></li>
+          <li><div>Tower Lead, Kimberly-Clark Desktop Services<em>Chennai, India (offshore)</em></div><span>2007 – 2011</span></li>
+        </ul>
+      </li>
+    </ol>
+
+    <details class="early">
+      <summary>Show earlier career (2000–2007)</summary>
+      <ol class="tl">
+        <li>
+          <div class="when">Dec 2004 – Jan 2007</div>
+          <h3>IT Service / System Administrator</h3>
+          <p class="org">IBM INFO Services · Chennai, India</p>
+          <ul>
+            <li>Managed IT operations for Bharti Cellular's Tamil Nadu circle within SLA and Information Security policy.</li>
+            <li>Administered Lotus Notes mail and Windows 2000 Active Directory; ran backups, patches and security updates across billing, Citrix and endpoint systems.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="when">Jun 2003 – Nov 2004</div>
+          <h3>IT Service / System Administrator</h3>
+          <p class="org">INFO Services · Chennai, India</p>
+          <ul><li>Administered Windows servers and Active Directory, monitored availability and capacity, and ran preventive maintenance.</li></ul>
+        </li>
+        <li>
+          <div class="when">Jun 2000 – May 2003</div>
+          <h3>IT Service / System Engineer</h3>
+          <p class="org">Orion Info Services · Madurai, India</p>
+          <ul><li>Supported and repaired desktops, laptops and peripherals; managed Windows, Office and antivirus; coordinated vendors on warranty and repairs.</li></ul>
+        </li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2 class="t">Skills</h2>
+    <p class="intro">What I bring to a delivery organization.</p>
+    <div class="skills">
+      <div class="skill"><h3>Service delivery and governance</h3>
+        <ul class="chips"><li>SLA / KPI management</li><li>Service governance</li><li>ITIL 4</li><li>Continual service improvement</li></ul></div>
+      <div class="skill"><h3>Budget and commercials</h3>
+        <ul class="chips"><li>Budgeting and forecasting</li><li>Cost optimization</li><li>Vendor management</li><li>Resource and capacity planning</li></ul></div>
+      <div class="skill"><h3>Stakeholders and leadership</h3>
+        <ul class="chips"><li>Executive stakeholders</li><li>Escalation management</li><li>Team leadership (200+)</li><li>Talent development</li><li>Succession planning</li></ul></div>
+      <div class="skill"><h3>Operations</h3>
+        <ul class="chips"><li>Incident, problem and change</li><li>Major incident management</li><li>End user and infrastructure services</li><li>Audit and compliance</li></ul></div>
+    </div>
+    <div class="skill" style="margin-top:20px"><h3>Tools and platforms</h3>
+      <ul class="chips"><li>ServiceNow</li><li>BMC Remedy</li><li>Jira</li><li>Microsoft 365 (Outlook, Teams)</li><li>Service reporting and dashboards</li></ul></div>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="wrap two">
+    <div>
+      <h2 class="t">Certifications</h2>
+      <ul class="list">
+        <li>ITIL 4 Foundation</li>
+        <li>Microsoft Azure Administrator (AZ-104)</li>
+        <li>Leadership Essentials: Managing Secure Delivery and Operations</li>
+        <li>Generative AI: AI and Data Analytics (Dojo, vILT)</li>
+        <li>Nexthink Certified Associate</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="t">Education</h2>
+      <ul class="list">
+        <li>Diploma in Electronics and Communication Engineering<br><span style="color:var(--muted)">KLN Memorial Polytechnic</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Hiring for service delivery leadership?</h2>
+        <p>Based in Chennai, India. Experienced with global teams and onsite client delivery in the United States.</p>
+      </div>
+      <ul>
+        <li><a href="mailto:gk31323@gmail.com">Email me<small>gk31323@gmail.com</small></a></li>
+        <li><a href="tel:+919789969696">Call me<small>+91-9789969696</small></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Karthikeyan Ganesan</div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fills = document.querySelectorAll('.fill');
+  var counts = document.querySelectorAll('[data-count]');
+
+  function run(){
+    fills.forEach(function(f){
+      f.style.transition = 'none';
+      f.style.width = f.dataset.from + '%';
+    });
+    counts.forEach(function(c){ c.textContent = c.dataset.from + c.dataset.suffix; });
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){
+      fills.forEach(function(f){ f.style.transition = ''; f.style.width = f.dataset.w + '%'; });
+      counts.forEach(function(c){
+        var from = +c.dataset.from, to = +c.dataset.count, s = c.dataset.suffix;
+        if(reduce){ c.textContent = to + s; return; }
+        var t0 = null, dur = 1600;
+        (function step(t){
+          if(t0 === null) t0 = t;
+          var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+          c.textContent = Math.round(from + (to - from) * e) + s;
+          if(p < 1) requestAnimationFrame(step);
+        })(performance.now());
+      });
+    }); });
+  }
+
+  setTimeout(run, 350);
+  document.getElementById('replay').addEventListener('click', run);
+
+  var root = document.documentElement, btn = document.getElementById('theme');
+  btn.addEventListener('click', function(){
+    var dark = root.dataset.theme ? root.dataset.theme === 'dark'
+      : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+  });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
